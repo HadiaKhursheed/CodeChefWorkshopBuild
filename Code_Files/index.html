@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Weather Forecast</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Weather Forecast</h1>
+      <div class="search">
+        <input type="text" id="city-input" placeholder="Enter city name" />
+        <button id="search-btn"><i class="fas fa-search"></i></button>
+      </div>
+      <div id="weather-info">
+        <h2 id="city-name"></h2>
+        <div id="weather-details">
+          <img id="weather-icon" src="" alt="Weather icon" />
+          <p id="temperature"></p>
+        </div>
+        <p id="description"></p>
+        <div id="additional-info">
+          <p id="humidity">
+            <i class="fas fa-tint"></i> <span id="humidity-value"></span>
+          </p>
+          <p id="wind-speed">
+            <i class="fas fa-wind"></i> <span id="wind-value"></span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
