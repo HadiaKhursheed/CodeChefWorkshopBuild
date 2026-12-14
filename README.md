@@ -11,5 +11,5 @@ Extensions to install in VS Code=> Prettier & Live Server
 <img width="500" height="120" alt="Live Server Extension" src="https://github.com/user-attachments/assets/34d548e2-ecd7-485a-bc12-95bfdd9a321a" />
 
 Make a folder & save the files- index.html, style.css & script.js
-Get your API key and add in the js file
+Get your API key for free=> https://openweathermap.org/api and add it in the .js file
 
